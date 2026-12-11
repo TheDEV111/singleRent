@@ -1,6 +1,7 @@
 # Seedfundin POC
 
-This repository contains the backend and frontend for the Seedfundin POC.
+This repository contains the backend and frontend for the Seedfu
+ndin POC.
 
 ## Architecture
 - **Backend:** Go, chi router, sqlc, PostgreSQL (PostGIS)
@@ -13,7 +14,8 @@ This repository contains the backend and frontend for the Seedfundin POC.
 
 ## Running Locally
 
-You can use the provided `Makefile` in the root directory to run the apps.
+You can use the provided `Makefile` in the root directory to run
+ the apps.
 
 1. **Start the database:**
    ```bash
@@ -38,7 +40,8 @@ You can use the provided `Makefile` in the root directory to run the apps.
 You can also run `make help` to see all available commands.
 
 ## Stopping the database
-When you're done developing, you can stop and remove the local database container by running:
+When you're done developing, you can stop and remove the local d
+atabase container by running:
 ```bash
 make db-down
 ```
