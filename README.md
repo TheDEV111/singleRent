@@ -45,3 +45,8 @@ atabase container by running:
 ```bash
 make db-down
 ```
+
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
