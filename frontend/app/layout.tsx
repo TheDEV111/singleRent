@@ -8,7 +8,7 @@ import { ReduxProvider } from "@/components/providers/ReduxProvider";
 const outfit = Outfit({ subsets: ['latin'], variable: '--font-outfit' });
 
 export const metadata: Metadata = {
-  title: "Seedfundin | Room & Apartment Rental Marketplace",
+  title: "SingleRent | Room & Apartment Rental Marketplace",
   description: "Find verified room shares and full apartments for rent. Connect directly with landlords with zero broker markup.",
 };
 

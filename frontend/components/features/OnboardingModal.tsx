@@ -35,7 +35,7 @@ export const OnboardingModal: React.FC<OnboardingModalProps> = ({
   };
 
   return (
-    <Modal isOpen={isOpen} onClose={onClose} title="Welcome to Seedfundin">
+    <Modal isOpen={isOpen} onClose={onClose} title="Welcome to SingleRent">
       <div className="space-y-6">
         <p className="text-[#2B2B26] text-center text-sm mb-6">
           How would you like to use the platform?

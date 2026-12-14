@@ -1,7 +1,7 @@
 openapi: 3.0.3
 info:
-  title: Seedfundin Marketplace API
-  description: API documentation for the Seedfundin Room & Apartment Marketplace MVP.
+  title: SingleRent Marketplace API
+  description: API documentation for the SingleRent Room & Apartment Marketplace MVP.
   version: 1.0.0
 servers:
   - url: http://localhost:8081/api/v1

@@ -50,7 +50,7 @@ export default function AdminLoginPage() {
             <ShieldCheck size={32} />
           </div>
           <h1 className="text-2xl font-extrabold text-charcoal">Admin Portal</h1>
-          <p className="text-sm text-gray-500 mt-2">Sign in to manage Seedfundin listings and user data.</p>
+          <p className="text-sm text-gray-500 mt-2">Sign in to manage SingleRent listings and user data.</p>
         </div>
 
         {error && (
@@ -71,7 +71,7 @@ export default function AdminLoginPage() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 className="w-full pl-11 pr-4 py-3 bg-white border border-gray-200 rounded-xl focus:outline-none focus:shadow-[0_0_0_2px_rgba(107,122,58,0.2)] focus:border-olive transition-all"
-                placeholder="admin@seedfundin.com"
+                placeholder="admin@singlerent.com"
               />
             </div>
           </div>

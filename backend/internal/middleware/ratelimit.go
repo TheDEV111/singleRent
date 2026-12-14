@@ -5,7 +5,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/seedfundin/backend/pkg/response"
+	"github.com/singlerent/backend/pkg/response"
 )
 
 type rateLimiter struct {

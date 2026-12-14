@@ -1,7 +1,6 @@
-# Seedfundin POC
+# SingleRent
 
-This repository contains the backend and frontend for the Seedfu
-ndin POC.
+A full-stack rental marketplace that connects landlords and agents directly with tenants. This repository contains the Go backend and the Next.js frontend.
 
 ## Architecture
 - **Backend:** Go, chi router, sqlc, PostgreSQL (PostGIS)
@@ -14,21 +13,21 @@ ndin POC.
 
 ## Running Locally
 
-You can use the provided `Makefile` in the root directory to run
- the apps.
+You can use the provided `Makefile` in the root directory to run the apps.
 
 1. **Start the database:**
    ```bash
    make db
    ```
-   *This starts a local PostGIS container on port 5432.*
+   *This starts a local PostGIS container on port 5435 (mapped to 5432 inside the container).*
 
 2. **Run the backend:**
-   Open a terminal in the root folder and run:
+   Open a terminal in the root folder, set the required JWT secret (your Supabase JWT secret), and run:
    ```bash
+   export JWT_SECRET="your-supabase-jwt-secret-key"
    make backend
    ```
-   *The Go server will start, typically on port 8080.*
+   *The Go server will start on port 8081 by default (override with `PORT`).*
 
 3. **Run the frontend:**
    Open another terminal in the root folder and run:
@@ -40,12 +39,10 @@ You can use the provided `Makefile` in the root directory to run
 You can also run `make help` to see all available commands.
 
 ## Stopping the database
-When you're done developing, you can stop and remove the local d
-atabase container by running:
+When you're done developing, you can stop and remove the local database container by running:
 ```bash
 make db-down
 ```
-
 
 ## License
 

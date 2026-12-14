@@ -92,7 +92,7 @@ export default function LoginPage() {
   return (
     <div className="min-h-[80vh] flex items-center justify-center p-4 bg-[#F7F7F2]">
       <Card className="w-full max-w-md p-6 space-y-6 shadow-xl rounded-3xl">
-        <h1 className="text-2xl font-bold text-center text-[#2B2B26]">Welcome Back to Seedfundin</h1>
+        <h1 className="text-2xl font-bold text-center text-[#2B2B26]">Welcome Back to SingleRent</h1>
         {step === 'email' ? (
           <form onSubmit={handleSendOTP} className="space-y-4">
             <Toggle

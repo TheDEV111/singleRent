@@ -4,9 +4,9 @@ export async function POST(request: Request) {
   try {
     const { email, password } = await request.json();
 
-    const adminEmail = process.env.ADMIN_EMAIL || 'admin@seedfundin.com';
+    const adminEmail = process.env.ADMIN_EMAIL || 'admin@singlerent.com';
     const adminPassword = process.env.ADMIN_PASSWORD || 'AdminPassword2026!';
-    const adminSecret = process.env.ADMIN_SECRET || 'seedfundin_admin_secret_2026';
+    const adminSecret = process.env.ADMIN_SECRET || 'singlerent_admin_secret_2026';
 
     if (email === adminEmail && password === adminPassword) {
       const response = NextResponse.json({ success: true });

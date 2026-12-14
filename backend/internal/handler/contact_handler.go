@@ -6,9 +6,9 @@ import (
 
 	"github.com/go-chi/chi/v5"
 	"github.com/google/uuid"
-	"github.com/seedfundin/backend/internal/domain"
-	"github.com/seedfundin/backend/internal/middleware"
-	"github.com/seedfundin/backend/pkg/response"
+	"github.com/singlerent/backend/internal/domain"
+	"github.com/singlerent/backend/internal/middleware"
+	"github.com/singlerent/backend/pkg/response"
 )
 
 type ContactHandler struct {

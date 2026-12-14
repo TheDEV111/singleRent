@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/seedfundin/backend/internal/domain"
+	"github.com/singlerent/backend/internal/domain"
 )
 
 type userService struct {

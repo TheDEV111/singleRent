@@ -144,7 +144,7 @@ function SignupForm() {
               >
                 <div className="text-center space-y-2">
                   <h1 className="text-3xl font-extrabold text-[#2B2B26] tracking-tight">Choose your path</h1>
-                  <p className="text-sm text-gray-500">How would you like to use Seedfundin?</p>
+                  <p className="text-sm text-gray-500">How would you like to use SingleRent?</p>
                 </div>
 
                 <div className="flex flex-col gap-4">

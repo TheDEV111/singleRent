@@ -24,17 +24,20 @@ func Load() (*Config, error) {
 	
 	cfg := &Config{
 		Port:        getEnv("PORT", "8081"),
-		DatabaseURL: getEnv("DATABASE_URL", "postgres://postgres:postgres@localhost:5435/seedfundin?sslmode=disable"),
-		JWTSecret:   getEnv("JWT_SECRET", "default-supa-secret-jwt-key-for-dev"),
+		DatabaseURL: getEnv("DATABASE_URL", "postgres://postgres:postgres@localhost:5435/singlerent?sslmode=disable"),
+		JWTSecret:   getEnv("JWT_SECRET", ""),
 		Environment:    getEnv("ENVIRONMENT", "development"),
 		BrevoAPIKey:    getEnv("BREVO_API_KEY", ""),
-		BrevoFromEmail: getEnv("BREVO_FROM_EMAIL", "hello@seedfundin.com"),
-		BrevoFromName:  getEnv("BREVO_FROM_NAME", "Seedfundin Marketplace"),
+		BrevoFromEmail: getEnv("BREVO_FROM_EMAIL", "hello@singlerent.com"),
+		BrevoFromName:  getEnv("BREVO_FROM_NAME", "SingleRent Marketplace"),
 		FrontendURL:    getEnv("FRONTEND_URL", "http://localhost:3000"),
 	}
 
 	if cfg.Port == "" {
 		return nil, fmt.Errorf("PORT configuration cannot be empty")
+	}
+	if cfg.JWTSecret == "" {
+		return nil, fmt.Errorf("JWT_SECRET configuration cannot be empty")
 	}
 	if cfg.DatabaseURL == "" {
 		return nil, fmt.Errorf("DATABASE_URL configuration cannot be empty")

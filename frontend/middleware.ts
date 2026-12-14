@@ -4,14 +4,14 @@ import type { NextRequest } from 'next/server';
 export function middleware(request: NextRequest) {
   const url = request.nextUrl.clone();
   
-  // Get hostname (e.g. admin.localhost:3000, admin.seedfundin.com)
+  // Get hostname (e.g. admin.localhost:3000, admin.singlerent.com)
   const hostname = request.headers.get('host') || '';
 
   // Check if it's the admin subdomain
   if (hostname.startsWith('admin.')) {
     // Check if the user is authenticated as an admin
     const adminToken = request.cookies.get('admin_session')?.value;
-    const isAuthenticated = adminToken === (process.env.ADMIN_SECRET || 'seedfundin_admin_secret_2026');
+    const isAuthenticated = adminToken === (process.env.ADMIN_SECRET || 'singlerent_admin_secret_2026');
 
     // Allow access to the login API route without redirecting
     if (url.pathname.startsWith('/api/admin/login')) {

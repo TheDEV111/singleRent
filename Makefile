@@ -10,7 +10,7 @@ frontend: ## Run the Next.js frontend server
 	cd frontend && npm run dev
 
 db: ## Start the local PostGIS database using Docker
-	docker run --name seedfundin-db -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD=postgres -e POSTGRES_DB=seedfundin -p 5435:5432 -d postgis/postgis:15-3.3
+	docker run --name singlerent-db -e POSTGRES_USER=postgres -e POSTGRES_PASSWORD=postgres -e POSTGRES_DB=singlerent -p 5435:5432 -d postgis/postgis:15-3.3
 
 db-down: ## Stop and remove the local PostGIS database
-	docker stop seedfundin-db && docker rm seedfundin-db
+	docker stop singlerent-db && docker rm singlerent-db

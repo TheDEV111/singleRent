@@ -3,7 +3,7 @@ package service
 import (
 	"context"
 
-	"github.com/seedfundin/backend/internal/domain"
+	"github.com/singlerent/backend/internal/domain"
 )
 
 type searchService struct {

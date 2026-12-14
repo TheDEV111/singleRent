@@ -4,9 +4,9 @@ import (
 	"encoding/json"
 	"net/http"
 
-	"github.com/seedfundin/backend/internal/domain"
-	"github.com/seedfundin/backend/internal/middleware"
-	"github.com/seedfundin/backend/pkg/response"
+	"github.com/singlerent/backend/internal/domain"
+	"github.com/singlerent/backend/internal/middleware"
+	"github.com/singlerent/backend/pkg/response"
 )
 
 type AuthHandler struct {

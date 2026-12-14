@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/seedfundin/backend/internal/domain"
+	"github.com/singlerent/backend/internal/domain"
 )
 
 type contactService struct {
@@ -61,7 +61,7 @@ func (s *contactService) RevealContact(ctx context.Context, listingID, tenantID 
 
 	// 5. Send notification email to the landlord using Brevo API
 	go func() {
-		subject := "Seedfundin - Someone is interested in your listing!"
+		subject := "SingleRent - Someone is interested in your listing!"
 		htmlBody := fmt.Sprintf(`
 		<div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; color: #2B2B26; background-color: #F7F7F2; border-radius: 12px;">
 			<div style="text-align: center; margin-bottom: 30px;">
@@ -78,7 +78,7 @@ func (s *contactService) RevealContact(ctx context.Context, listingID, tenantID 
 				<p style="font-size: 15px; color: #666; margin-bottom: 0;">They viewed the contact information for your listing at <strong>%s</strong>.</p>
 			</div>
 			<div style="text-align: center; margin-top: 20px; font-size: 12px; color: #888;">
-				<p>&copy; %d Seedfundin Marketplace. All rights reserved.</p>
+				<p>&copy; %d SingleRent Marketplace. All rights reserved.</p>
 			</div>
 		</div>`, landlord.Name, tenant.Name, tenant.Phone, listing.Address, time.Now().Year())
 		

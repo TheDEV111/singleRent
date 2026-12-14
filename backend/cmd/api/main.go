@@ -9,13 +9,13 @@ import (
 
 	"github.com/go-chi/chi/v5"
 	_ "github.com/lib/pq"
-	"github.com/seedfundin/backend/internal/config"
-	"github.com/seedfundin/backend/internal/handler"
-	"github.com/seedfundin/backend/internal/middleware"
-	"github.com/seedfundin/backend/internal/repository"
-	"github.com/seedfundin/backend/internal/repository/db"
-	"github.com/seedfundin/backend/internal/repository/postgres"
-	"github.com/seedfundin/backend/internal/service"
+	"github.com/singlerent/backend/internal/config"
+	"github.com/singlerent/backend/internal/handler"
+	"github.com/singlerent/backend/internal/middleware"
+	"github.com/singlerent/backend/internal/repository"
+	"github.com/singlerent/backend/internal/repository/db"
+	"github.com/singlerent/backend/internal/repository/postgres"
+	"github.com/singlerent/backend/internal/service"
 )
 
 func main() {
@@ -149,7 +149,7 @@ func main() {
 
 	// 8. Start HTTP Server
 	addr := fmt.Sprintf(":%s", cfg.Port)
-	log.Printf("Starting Seedfundin marketplace API server on %s (env: %s)", addr, cfg.Environment)
+	log.Printf("Starting SingleRent marketplace API server on %s (env: %s)", addr, cfg.Environment)
 	if err := http.ListenAndServe(addr, r); err != nil {
 		log.Fatalf("Server terminated: %v", err)
 	}

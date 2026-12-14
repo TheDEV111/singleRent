@@ -3,7 +3,7 @@ package postgres
 import (
 	"context"
 	"database/sql"
-	"github.com/seedfundin/backend/internal/domain"
+	"github.com/singlerent/backend/internal/domain"
 )
 
 type applicationRepo struct {

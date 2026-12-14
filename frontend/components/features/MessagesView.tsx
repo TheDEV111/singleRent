@@ -108,7 +108,7 @@ export const MessagesView = () => {
           ) : (
             <>
               <div className="self-start bg-white border border-gray-100 text-charcoal px-5 py-3 rounded-2xl rounded-tl-sm max-w-[70%] shadow-sm flex flex-col">
-                <span>Hi! Is the apartment still available? I saw your listing on Seedfundin.</span>
+                <span>Hi! Is the apartment still available? I saw your listing on SingleRent.</span>
                 <span className="text-[10px] text-gray-400 self-end mt-1">10:42 AM</span>
               </div>
             </>

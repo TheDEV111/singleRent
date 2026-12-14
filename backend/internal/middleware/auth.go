@@ -6,7 +6,7 @@ import (
 	"strings"
 
 	"github.com/golang-jwt/jwt/v5"
-	"github.com/seedfundin/backend/pkg/response"
+	"github.com/singlerent/backend/pkg/response"
 )
 
 type userClaimsKey struct{}

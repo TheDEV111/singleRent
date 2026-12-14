@@ -68,7 +68,7 @@ export const ProfileView = () => {
               <>
                 <div className="bg-white p-6 rounded-2xl border border-gray-100 shadow-sm">
                   <h3 className="text-lg font-bold mb-4 flex items-center gap-2"><Building className="text-olive" /> Landlord Verification</h3>
-                  <p className="text-sm text-gray-600 mb-4">To list properties on Seedfundin, we require landlords to pass our strict KYC and property ownership verification.</p>
+                  <p className="text-sm text-gray-600 mb-4">To list properties on SingleRent, we require landlords to pass our strict KYC and property ownership verification.</p>
                   <div className="space-y-4">
                     <div className="flex justify-between items-center p-4 bg-green-50 rounded-xl border border-green-100">
                       <div>

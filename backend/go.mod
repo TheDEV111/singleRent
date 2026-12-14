@@ -1,4 +1,4 @@
-module github.com/seedfundin/backend
+module github.com/singlerent/backend
 
 go 1.18
 

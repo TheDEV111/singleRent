@@ -22,7 +22,7 @@ export const ContactModal: React.FC<ContactModalProps> = ({
   if (!contact) return null;
 
   const cleanPhone = contact.landlord_phone.replace(/[^0-9+]/g, '');
-  const encodedText = encodeURIComponent(`Hi ${contact.landlord_name}, I saw your listing at ${listingAddress} on Seedfundin and I'm interested in viewing it!`);
+  const encodedText = encodeURIComponent(`Hi ${contact.landlord_name}, I saw your listing at ${listingAddress} on SingleRent and I'm interested in viewing it!`);
   const whatsappUrl = `https://wa.me/${cleanPhone.replace('+', '')}?text=${encodedText}`;
 
   return (

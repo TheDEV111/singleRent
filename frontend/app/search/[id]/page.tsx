@@ -228,7 +228,7 @@ export default function ListingDetailPage() {
               </Button>
 
               <div className="text-center text-xs text-gray-500 pt-2 border-t border-[#E2E8F0]">
-                Zero broker fees • Secured by Seedfundin Analytics
+                Zero broker fees • Secured by SingleRent Analytics
               </div>
             </Card>
           </div>

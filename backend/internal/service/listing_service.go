@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/seedfundin/backend/internal/domain"
+	"github.com/singlerent/backend/internal/domain"
 )
 
 type listingService struct {

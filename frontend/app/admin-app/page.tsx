@@ -78,7 +78,7 @@ export default function AdminDashboardPage() {
             <h1 className="text-2xl sm:text-3xl font-extrabold text-[#2B2B26]">Moderation Center</h1>
           </div>
           <p className="text-sm text-gray-600 max-w-md">
-            Review and moderate marketplace listings to ensure safety and compliance with Seedfundin guidelines.
+            Review and moderate marketplace listings to ensure safety and compliance with SingleRent guidelines.
           </p>
         </div>
         

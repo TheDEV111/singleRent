@@ -3,7 +3,7 @@ version: '3.8'
 services:
   postgres:
     image: postgis/postgis:15-3.3
-    container_name: seedfundin_postgres
+    container_name: singlerent_postgres
     environment:
       POSTGRES_DB: marketplace
       POSTGRES_USER: postgres
@@ -22,7 +22,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: seedfundin_api
+    container_name: singlerent_api
     ports:
       - "8080:8080"
     environment:

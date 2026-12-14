@@ -1,4 +1,4 @@
-# Seedfundin Rental Marketplace Frontend MVP
+# SingleRent Rental Marketplace Frontend MVP
 
 A Next.js 15 App Router frontend for the room & apartment rental marketplace MVP, built using TypeScript, Tailwind CSS, and an Olive Green & White design system.
 
@@ -69,9 +69,9 @@ Components consume these variables via Tailwind utility classes (`bg-olive`, `bg
 npm install
 ```
 
-2. Set environment variable for backend URL (optional, defaults to `http://localhost:8080/api/v1`):
+2. Set environment variable for backend URL (optional, defaults to `http://localhost:8081/api/v1`):
 ```bash
-export NEXT_PUBLIC_API_URL="http://localhost:8080/api/v1"
+export NEXT_PUBLIC_API_URL="http://localhost:8081/api/v1"
 ```
 
 3. Start dev server:

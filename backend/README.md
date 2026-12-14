@@ -1,4 +1,4 @@
-# Seedfundin Rental Marketplace Backend MVP
+# SingleRent Rental Marketplace Backend MVP
 
 A high-performance Go backend service for a room & apartment rental marketplace MVP built using clean layered architecture.
 
@@ -77,7 +77,7 @@ docker-compose up --build
 
 1. Start PostgreSQL with PostGIS:
 ```bash
-docker run -d --name seedfundin_pg \
+docker run -d --name singlerent_pg \
   -e POSTGRES_DB=marketplace \
   -e POSTGRES_USER=postgres \
   -e POSTGRES_PASSWORD=postgrespassword \

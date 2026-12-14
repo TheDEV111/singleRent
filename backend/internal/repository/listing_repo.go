@@ -8,8 +8,8 @@ import (
 
 	"github.com/google/uuid"
 	"github.com/lib/pq"
-	"github.com/seedfundin/backend/internal/domain"
-	"github.com/seedfundin/backend/internal/repository/db"
+	"github.com/singlerent/backend/internal/domain"
+	"github.com/singlerent/backend/internal/repository/db"
 )
 
 type ListingRepo struct {

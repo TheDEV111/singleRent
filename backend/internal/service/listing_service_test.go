@@ -5,8 +5,8 @@ import (
 	"testing"
 
 	"github.com/google/uuid"
-	"github.com/seedfundin/backend/internal/domain"
-	"github.com/seedfundin/backend/internal/service"
+	"github.com/singlerent/backend/internal/domain"
+	"github.com/singlerent/backend/internal/service"
 )
 
 // MockUserRepository implements domain.UserRepository for unit testing
