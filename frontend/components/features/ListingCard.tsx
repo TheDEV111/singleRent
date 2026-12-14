@@ -14,8 +14,8 @@ export interface ListingCardProps {
 
 export const ListingCard: React.FC<ListingCardProps> = ({ listing }) => {
   const defaultImage = listing.property_type === 'room'
-    ? 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80'
-    : 'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80';
+    ? '/mock-prop-1.jpg'
+    : '/mock-prop-3.jpg';
 
   const photoUrl = listing.photos && listing.photos.length > 0 ? listing.photos[0] : defaultImage;
 

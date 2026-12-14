@@ -92,7 +92,7 @@ export default function ListingDetailPage() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 rounded-2xl overflow-hidden shadow-sm">
           <div className="md:col-span-2 relative aspect-[16/10] bg-gray-200">
             <Image
-              src={listing.photos[0] || 'https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80'}
+              src={listing.photos[0] || '/mock-prop-1.jpg'}
               alt={listing.address}
               fill
               className="object-cover"
@@ -102,7 +102,7 @@ export default function ListingDetailPage() {
           <div className="hidden md:flex flex-col gap-4">
             <div className="relative aspect-[16/10] bg-gray-200 rounded-xl overflow-hidden flex-1">
               <Image
-                src={listing.photos[1] || 'https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=800&q=80'}
+                src={listing.photos[1] || '/mock-prop-2.jpg'}
                 alt="Room detail"
                 fill
                 className="object-cover"

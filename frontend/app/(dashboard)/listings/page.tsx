@@ -22,7 +22,7 @@ export default function MyListingsPage() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           <div className="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm group">
             <div className="h-48 bg-gray-200 relative">
-              <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80" alt="Property" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <img src="/mock-prop-1.jpg" alt="Property" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
               <div className="absolute top-3 left-3 bg-green-500 text-white text-xs font-bold px-2 py-1 rounded-md shadow-sm">
                 Active
               </div>
@@ -45,7 +45,7 @@ export default function MyListingsPage() {
           
           <div className="bg-white border border-gray-200 rounded-2xl overflow-hidden shadow-sm group">
             <div className="h-48 bg-gray-200 relative">
-              <img src="https://images.unsplash.com/photo-1598928506311-c55ded91a20c?auto=format&fit=crop&w=800&q=80" alt="Property" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              <img src="/mock-prop-2.jpg" alt="Property" className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
               <div className="absolute top-3 left-3 bg-amber-500 text-white text-xs font-bold px-2 py-1 rounded-md shadow-sm">
                 Draft
               </div>

@@ -8,7 +8,7 @@ ON CONFLICT (id) DO NOTHING;
 -- Insert dummy landlord into our public.users table
 INSERT INTO public.users (supabase_id, name, phone, email, account_type, verified)
 VALUES
-('00000000-0000-0000-0000-000000000001', 'John Landlord', '+2348012345678', 'landlord@example.com', 'landlord', true)
+('00000000-0000-0000-0000-000000000001', 'John Landlord', '+2340000000000', 'landlord@example.com', 'landlord', true)
 ON CONFLICT (email) DO NOTHING;
 
 -- Insert the 3 original mock properties

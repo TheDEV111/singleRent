@@ -57,7 +57,7 @@ export default function NewListingPage() {
 
     if (uploadedPhotoUrls.length === 0) {
       // Fallback dummy image if no files selected
-      uploadedPhotoUrls = ['https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=800&q=80'];
+      uploadedPhotoUrls = ['/mock-prop-1.jpg'];
     }
 
     const payload = {
